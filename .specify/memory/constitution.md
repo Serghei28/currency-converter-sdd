@@ -1,13 +1,12 @@
 <!--
 Sync Impact Report
-Version change: uninitialized → 1.0.0
-Modified principles: None; this constitution is initialized from the active scaffold.
-Added principles: Accurate Conversion and Rounding; Traceable, Fresh Rates;
-  Validated Inputs and Transparent Failures; Verification at Boundaries;
-  Secure and Accessible by Default.
-Added sections: Product and Data Constraints; Delivery and Quality Gates.
+Version change: 1.0.0 → 1.1.0
+Modified principles: None.
+Added principles: Graphical User Interface; Persistent Offline Rate Availability.
+Modified sections: Delivery and Quality Gates.
+Added sections: None.
 Removed sections: None.
-Follow-up TODO: Confirm the original ratification date from project records.
+Follow-up TODOs: None.
 -->
 
 # Currency Converter Constitution
@@ -49,6 +48,20 @@ conversion flows MUST be operable by keyboard and expose meaningful labels and
 errors to assistive technology. This protects integrations and keeps the core
 task usable by a broad range of users.
 
+### VI. Graphical User Interface
+The application MUST provide a graphical user interface for currency
+conversion. A console-only application does not satisfy this requirement.
+
+### VII. Persistent Offline Rate Availability
+The application MUST persist the latest successfully retrieved exchange-rate
+data in local storage, and that data MUST survive application restarts. When
+the network is unavailable, the application MUST remain operational without
+crashing and MUST offer the latest successfully cached exchange rates while
+clearly displaying their actual rate date. When the provider returns an empty
+response, including on weekends or holidays, the application MUST use the
+latest available exchange rates and explicitly inform the user of their actual
+rate date. An empty response MUST NOT replace usable cached rate data.
+
 ## Product and Data Constraints
 
 Currency identifiers MUST use ISO 4217 codes where applicable. Conversion
@@ -60,8 +73,11 @@ conversion from a guaranteed transaction or settlement amount.
 
 Changes MUST preserve existing behavior unless an intentional change is
 documented. Automated tests relevant to the change MUST pass before release.
-User-visible changes to rate freshness, rounding, supported currencies, or
-failure behavior MUST be documented alongside the implementation.
+Tests covering exchange-rate behavior MUST verify persistence across
+application restarts, continued operation without a network connection, and
+fallback behavior for empty provider responses. User-visible changes to rate
+freshness, rounding, supported currencies, GUI behavior, caching, or failure
+behavior MUST be documented alongside the implementation.
 
 ## Governance
 
@@ -75,4 +91,4 @@ Versioning follows semantic versioning: MAJOR for backward-incompatible
 governance changes, MINOR for new principles or materially expanded
 requirements, and PATCH for clarifications and non-semantic refinements.
 
-**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): confirm original adoption date from project records | **Last Amended**: 2026-12-01
+**Version**: 1.1.0 | **Ratified**: 2026-12-01 | **Last Amended**: 2026-12-01
