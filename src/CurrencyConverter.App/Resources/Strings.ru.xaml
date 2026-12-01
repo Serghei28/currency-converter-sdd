@@ -1,0 +1,25 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="AppTitle">Конвертер валют BNM</sys:String>
+    <sys:String x:Key="AppSubtitle">Официальные курсы Национального банка Молдовы</sys:String>
+
+    <sys:String x:Key="AmountLabel">Сумма:</sys:String>
+    <sys:String x:Key="AmountHelpText">Введите положительное число. Десятичный разделитель — точка или запятая, без разделителей разрядов.</sys:String>
+
+    <sys:String x:Key="SourceCurrencyLabel">Исходная валюта:</sys:String>
+    <sys:String x:Key="TargetCurrencyLabel">Целевая валюта:</sys:String>
+
+    <sys:String x:Key="ConvertButtonText">Конвертировать</sys:String>
+    <sys:String x:Key="RefreshButtonText">Обновить курсы</sys:String>
+    <sys:String x:Key="AcceptCacheButtonText">Использовать кэш</sys:String>
+    <sys:String x:Key="DeclineCacheButtonText">Отказаться</sys:String>
+
+    <sys:String x:Key="ResultSectionTitle">Результат конвертации</sys:String>
+    <sys:String x:Key="ResultSourceLabel">Исходная сумма:</sys:String>
+    <sys:String x:Key="ResultTargetLabel">Рассчитанная сумма:</sys:String>
+    <sys:String x:Key="ResultDateLabel">Фактическая дата курса:</sys:String>
+    <sys:String x:Key="ResultOriginLabel">Источник данных:</sys:String>
+
+    <sys:String x:Key="StatusSectionTitle">Состояние курсов</sys:String>
+</ResourceDictionary>
