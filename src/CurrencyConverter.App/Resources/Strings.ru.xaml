@@ -22,4 +22,12 @@
     <sys:String x:Key="ResultOriginLabel">Источник данных:</sys:String>
 
     <sys:String x:Key="StatusSectionTitle">Состояние курсов</sys:String>
+    <sys:String x:Key="ValidationErrorTitle">Ошибка ввода</sys:String>
+    <sys:String x:Key="CacheOfferTitle">Доступен локальный кэш</sys:String>
+
+    <sys:String x:Key="StateBadgeLoading">Загрузка</sys:String>
+    <sys:String x:Key="StateBadgeOnline">Онлайн BNM</sys:String>
+    <sys:String x:Key="StateBadgeCacheOffered">Предупреждение</sys:String>
+    <sys:String x:Key="StateBadgeCacheActive">Локальный кэш</sys:String>
+    <sys:String x:Key="StateBadgeUnavailable">Ошибка</sys:String>
 </ResourceDictionary>

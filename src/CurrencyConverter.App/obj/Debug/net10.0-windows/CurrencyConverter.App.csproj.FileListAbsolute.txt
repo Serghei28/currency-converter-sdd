@@ -24,3 +24,4 @@ C:\Users\Bunker\Desktop\currency-converter-sdd\src\CurrencyConverter.App\obj\Deb
 C:\Users\Bunker\Desktop\currency-converter-sdd\src\CurrencyConverter.App\obj\Debug\net10.0-windows\Views\MainWindow.baml
 C:\Users\Bunker\Desktop\currency-converter-sdd\src\CurrencyConverter.App\obj\Debug\net10.0-windows\App.baml
 C:\Users\Bunker\Desktop\currency-converter-sdd\src\CurrencyConverter.App\obj\Debug\net10.0-windows\Views\MainWindow.g.cs
+C:\Users\Bunker\Desktop\currency-converter-sdd\src\CurrencyConverter.App\obj\Debug\net10.0-windows\Resources\Theme.baml
